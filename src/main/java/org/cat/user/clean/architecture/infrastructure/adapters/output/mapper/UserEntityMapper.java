@@ -7,6 +7,7 @@ import org.mapstruct.factory.Mappers;
 
 @Mapper
 public interface UserEntityMapper {
+
     UserEntityMapper INSTANCE = Mappers.getMapper(UserEntityMapper.class);
 
     UserEntity toUserEntity(User user);
